@@ -1,0 +1,35 @@
+{
+ "talks_used": 10000,
+ "manual_subs": 2945,
+ "auto_subs": 7055,
+ "scanned_candidates": 15538,
+ "status_counts": {
+  "ok": 10110,
+  "excluded_non_english_audio": 3119,
+  "no_usable_en_subs": 50,
+  "excluded_after_cutoff": 1130,
+  "no_en_subs": 1100,
+  "unavailable": 25,
+  "excluded_non_english_text": 4
+ },
+ "rank_range_scanned": [
+  1,
+  15538
+ ],
+ "views_of_last_included": 59671,
+ "mean_of_per_talk_mean_wpm_first15min": 147.00017676025055,
+ "sd_of_per_talk_mean_wpm_first15min": 28.219022456171285,
+ "median_per_talk_wpm_first15min": 146.93333333333334,
+ "pooled_mean_wpm_first15min": 147.52563485877923,
+ "per_talk_wpm_lt60": 99,
+ "per_talk_wpm_gt250": 3,
+ "talks_with_both_tracks": 2161,
+ "both_tracks_mean_wpm_manual": 141.8888859529956,
+ "both_tracks_mean_wpm_auto": 145.30996346712453,
+ "fetch_stats": {
+  "bot_checks": 16,
+  "other_errors": 45,
+  "permanent": 14
+ },
+ "label": "top10k"
+}
