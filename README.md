@@ -36,7 +36,9 @@ The same plots with 95% confidence intervals of the mean are in [`results/top1k/
 
 ### Top 10,000
 
-A top-10,000 run is in progress. It will be added as `results/top10k/` (and as a new version of the Kaggle dataset) with the maintainer script `publish_update.sh` described below; until then only the 1k results are published. Provisional snapshots of the unfinished run are *not* published.
+<!-- TOP10K:START -->
+A top-10,000 run is in progress. It will be added here (and as a new version of the Kaggle dataset) with the maintainer script `publish_update.sh` described below; until then only the 1k results are published. Provisional snapshots of the unfinished run are *not* published.
+<!-- TOP10K:END -->
 
 ## Method
 

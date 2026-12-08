@@ -15,10 +15,12 @@ GITHUB = 'https://github.com/artafather/tedx-speaking-pace'
 NB_URL = 'https://www.kaggle.com/code/artafather/tedx-speaking-pace-bar-plot'
 TITLE = 'TEDx Talks Speaking Pace (WPM per 10 s)'
 SUBTITLE = 'Words per minute in 10-second bins across the most-viewed TEDx talks'
-KEYWORDS = ['linguistics', 'education', 'text', 'audio', 'video', 'social science']  # replaced by what Kaggle accepts, see publish script
+KEYWORDS = ['linguistics', 'education', 'text', 'audio', 'video']  # Kaggle allows at most 5 tags
 SOURCES = ('YouTube "TEDx Talks" channel (https://www.youtube.com/@TEDx): video metadata (title, exact view count, upload date, duration) '
            'and the English caption tracks (manual captions, or YouTube automatic speech recognition) fetched with yt-dlp in December 2026. '
-           'Only derived numbers are published; the caption text itself is not redistributed. Code: ' + GITHUB)
+           'Only derived numbers are published; the caption text itself is not redistributed. Code: ' + GITHUB + '. ' +
+           'Collection methodology: the channel Popular listing is paged through YouTube InnerTube; each candidate video is fetched in parallel with yt-dlp '
+           '(metadata + json3 caption tracks) with retries; words are counted per 10-second bin (see the repository README for the exact method and commands).')
 
 def labels_in(results):
     labs = sorted((d for d in os.listdir(results) if os.path.isdir(os.path.join(results, d))),
@@ -26,7 +28,7 @@ def labels_in(results):
     return labs
 
 def fields(cols, types=None):
-    return [{'name': n, 'title': n, 'description': d, 'type': (types or {}).get(n, 'string')} for n, d in cols]
+    return [{'name': n, 'description': d} for n, d in cols]  # types are auto-detected by Kaggle
 
 def types_for(kind):
     num = {'views_rank': 'integer', 'listing_rank': 'integer', 'views': 'integer', 'duration_s': 'integer', 'words': 'integer',
@@ -163,7 +165,7 @@ def main():
     ap.add_argument('--results', default=os.path.join(os.path.dirname(HERE), 'results'))
     ap.add_argument('--out')
     ap.add_argument('--dictionary')
-    ap.add_argument('--freq', default='never')
+    ap.add_argument('--freq', default='never')  # one-off snapshot; a 10k update is published as a new version
     ap.add_argument('--keywords', default=','.join(KEYWORDS))
     a = ap.parse_args()
     labs = labels_in(a.results)
