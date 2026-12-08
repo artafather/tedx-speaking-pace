@@ -1,0 +1,27 @@
+# raw YouTube caption data (copyrighted) and all caches - NEVER commit
+data/
+**/data/subs/
+*.json3
+*.srt
+*.vtt
+# environments, logs, caches
+venv/
+.venv/
+env/
+*.log
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+# large intermediates (the derived CSV matrix is published instead)
+*.npy
+snapshots/
+results_v1/
+*.tmp
+.*.tmp.png
+.DS_Store
+# secrets
+kaggle.json
+.kaggle/

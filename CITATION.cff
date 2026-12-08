@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite it as below."
+title: "TEDx speaking pace: words per minute in 10-second bins across the most-viewed TEDx talks"
+type: software
+authors:
+  - family-names: Ashrafnejad
+    given-names: Arash
+repository-code: "https://github.com/artafather/tedx-speaking-pace"
+url: "https://www.kaggle.com/datasets/artafather/tedx-talks-speaking-pace"
+license: MIT
+date-released: "2026-12-08"
+version: "1.0.0"
+keywords:
+  - TEDx
+  - speaking rate
+  - words per minute
+  - YouTube
+  - speech
+  - captions
+abstract: >-
+  Code and derived data measuring the speaking pace (words per minute, 10-second bins)
+  of the most-viewed English-language TEDx talks on the official TEDx YouTube channel
+  uploaded before 2025. Derived data (no caption text) is released under CC BY 4.0 on Kaggle.
