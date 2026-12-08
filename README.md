@@ -111,7 +111,7 @@ Full dictionary for every column of every file: [docs/DATA_DICTIONARY.md](docs/D
 * **Transcript-based.** WPM counts caption words, not syllables or acoustic speech rate. Human captions often drop fillers/repetitions; ASR keeps them (in the 1k run auto-captioned talks average ~6 WPM higher; that mixes transcription style, real differences and different talk populations). Manual cues are spread uniformly, so timing inside one cue is approximate.
 * **Non-speech content.** Music/performance talks (e.g. beatboxing) are kept if they have caption text; their WPM is not speech pace (9 of 1,000 talks have a per-talk mean below 60 WPM).
 * **Language detection** relies on YouTube's `-orig` marker; about 1-2% of talks may be mislabelled in either direction. Videos that are age-restricted (7 in the 1k scan) cannot be fetched without cookies and are skipped.
-* **Late bins are noisy.** N falls from 583 talks at 15 min to 133 at 19 min and 86 at 20 min; bins with N < 30 (from about 25 min) are greyed out.
+* **Late bins are noisy.** N falls from 583 talks at 15 min to 133 at 19 min and 86 at 20 min; bins with N < 30 (from about 24 min) are greyed out.
 * **Most-viewed ≠ typical.** Popular talks are a biased sample of all TEDx talks. View counts drift over time, so ranks near the cut-off can change on re-runs.
 * **Channel scope.** Only talks on the main *TEDx Talks* channel are included (not livestreams/Shorts or other TED channels). The popular listing is exhausted at ~21.7k videos, so top-N beyond that is not possible.
 
